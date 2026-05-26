@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>金津技研 採用LP ワイヤーフレーム（スマホ版）</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #f0ede8; font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif; padding: 40px 20px 60px; min-height: 100vh; }
+  h1.page-title { text-align: center; font-size: 13px; font-weight: 500; color: #888; letter-spacing: 0.08em; margin-bottom: 28px; }
+
+  .phone { width: 340px; margin: 0 auto; background: #e2dfd9; border-radius: 40px; padding: 14px; box-shadow: 0 2px 0 #c8c4be, 0 4px 0 #b8b4ae; }
+  .phone-inner { background: #fff; border-radius: 28px; overflow: hidden; }
+
+  .sec { border-bottom: 1px solid #eee; padding: 18px 16px; }
+  .sec:last-child { border-bottom: none; }
+  .sec-label { font-size: 9px; font-weight: 700; color: #aaa; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 10px; display: flex; align-items: center; gap: 6px; }
+  .sec-label::after { content: ''; flex: 1; height: 0.5px; background: #eee; }
+
+  .img-block { background: #f5f3ef; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #bbb; font-size: 11px; border: 1px dashed #ddd; gap: 8px; }
+  .headline { font-size: 18px; font-weight: 700; color: #222; line-height: 1.55; margin-bottom: 8px; }
+  .sub { font-size: 11px; color: #777; line-height: 1.7; margin-bottom: 12px; }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+  .badge { font-size: 10px; padding: 3px 9px; border-radius: 20px; border: 1px solid #ddd; color: #666; background: #fafafa; }
+
+  .btn-primary { display: block; width: 100%; padding: 13px; text-align: center; font-size: 13px; font-weight: 700; border-radius: 10px; background: #1a8a64; color: #fff; border: none; margin-bottom: 8px; text-decoration: none; }
+  .btn-secondary { display: block; width: 100%; padding: 12px; text-align: center; font-size: 13px; border-radius: 10px; border: 1px solid #ddd; color: #444; background: #fff; text-decoration: none; }
+
+  .date-block { background: #f5f3ef; border-radius: 10px; padding: 0 14px; }
+  .date-row { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #e8e5e0; }
+  .date-row:last-child { border-bottom: none; }
+  .date-main { font-size: 13px; font-weight: 700; color: #222; }
+  .date-sub { font-size: 10px; color: #888; margin-top: 2px; }
+  .btn-sm { padding: 7px 14px; font-size: 11px; font-weight: 700; border-radius: 8px; background: #1a8a64; color: #fff; border: none; white-space: nowrap; text-decoration: none; display: inline-block; }
+  .fly-note { font-size: 10px; color: #999; text-align: center; margin-top: 10px; }
+
+  .anxiety-list { border: 1px solid #eee; border-radius: 10px; overflow: hidden; }
+  .anx-item { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border-bottom: 1px solid #eee; background: #fff; }
+  .anx-item:last-child { border-bottom: none; }
+  .anx-icon { width: 26px; height: 26px; border-radius: 50%; background: #fff8ec; border: 1px solid #f5d08a; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .anx-text { font-size: 12px; color: #333; line-height: 1.55; }
+  .resolve-box { background: #e8f8f1; border-radius: 10px; padding: 12px 14px; margin-top: 12px; }
+  .resolve-text { font-size: 12px; color: #0d6b4a; line-height: 1.7; font-weight: 600; }
+
+  .step-list { display: flex; flex-direction: column; gap: 0; }
+  .step-row { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px dashed #eee; }
+  .step-row:last-child { border-bottom: none; }
+  .step-num { width: 24px; height: 24px; border-radius: 50%; background: #e8f8f1; color: #0d6b4a; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .step-main { font-size: 12px; font-weight: 600; color: #222; }
+  .step-note { font-size: 10px; color: #888; margin-top: 2px; }
+  .icon-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .icon-item { background: #f5f3ef; border-radius: 8px; padding: 9px 10px; display: flex; align-items: center; gap: 8px; }
+  .icon-item .ti { font-size: 17px; color: #1a8a64; }
+  .icon-label { font-size: 11px; color: #333; }
+
+  .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 8px; }
+  .photo-box { height: 72px; border-radius: 8px; background: #f5f3ef; border: 1px dashed #ddd; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10px; color: #aaa; }
+  .photo-box .ti { font-size: 20px; }
+  .video-box { background: #f5f3ef; border-radius: 8px; height: 84px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px dashed #ddd; }
+  .play-btn { width: 32px; height: 32px; border-radius: 50%; background: #fff; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; }
+
+  .reason-list { display: flex; flex-direction: column; gap: 8px; }
+  .reason-card { background: #f5f3ef; border-radius: 10px; padding: 12px 14px; }
+  .reason-num { font-size: 9px; color: #1a8a64; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 4px; }
+  .reason-title { font-size: 13px; font-weight: 700; color: #222; margin-bottom: 4px; }
+  .reason-desc { font-size: 11px; color: #666; line-height: 1.6; }
+
+  .interview-card { background: #f5f3ef; border-radius: 10px; padding: 14px; }
+  .avatar { width: 42px; height: 42px; border-radius: 50%; background: #e8f8f1; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #0d6b4a; font-weight: 700; flex-shrink: 0; text-align: center; line-height: 1.4; }
+  .iname { font-size: 13px; font-weight: 700; color: #222; }
+  .iattr { font-size: 10px; color: #888; margin-top: 2px; }
+  .quote-box { margin-top: 10px; padding: 9px 11px; background: #fff; border-left: 3px solid #c8e8dc; }
+  .quote-box.after { border-left-color: #1a8a64; margin-top: 6px; }
+  .quote-label { font-size: 9px; color: #1a8a64; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 3px; }
+  .quote-text { font-size: 11px; color: #555; line-height: 1.65; }
+
+  .flow-list { display: flex; flex-direction: column; }
+  .flow-step { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px dashed #eee; }
+  .flow-step:last-child { border-bottom: none; }
+  .flow-num { width: 26px; height: 26px; border-radius: 50%; background: #e8f8f1; color: #0d6b4a; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .flow-text { font-size: 12px; color: #333; line-height: 1.55; padding-top: 4px; }
+  .caution-box { background: #fff8ec; border-radius: 8px; padding: 10px 12px; margin-top: 12px; border: 1px solid #f5d08a; }
+  .caution-text { font-size: 11px; color: #7a5a0d; line-height: 1.65; }
+
+  .req-table { width: 100%; font-size: 12px; }
+  .req-table tr td { padding: 9px 0; border-bottom: 1px solid #f0ede8; vertical-align: top; }
+  .req-table tr:last-child td { border-bottom: none; }
+  .req-label { color: #888; width: 38%; }
+  .req-val { color: #222; font-weight: 600; text-align: right; }
+  .btn-link { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; padding: 11px; border-radius: 10px; border: 1px solid #ddd; color: #444; background: #fafafa; font-size: 12px; margin-top: 12px; text-decoration: none; }
+
+  .faq-list { display: flex; flex-direction: column; }
+  .faq-item { padding: 10px 0; border-bottom: 1px solid #f0ede8; }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-q { font-size: 12px; font-weight: 600; color: #222; margin-bottom: 4px; display: flex; gap: 6px; }
+  .q-badge { color: #1a8a64; font-weight: 700; flex-shrink: 0; }
+  .faq-a { font-size: 11px; color: #666; line-height: 1.65; padding-left: 18px; }
+
+  .cta-lead { text-align: center; margin-bottom: 16px; }
+  .cta-lead strong { display: block; font-size: 15px; font-weight: 700; color: #222; margin-bottom: 4px; }
+  .cta-lead span { font-size: 11px; color: #888; }
+  .form-card { background: #fff; border-radius: 12px; border: 1px solid #e8e5e0; padding: 14px; }
+  .form-label { font-size: 10px; color: #888; margin-bottom: 5px; }
+  .form-select { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #ddd; font-size: 12px; color: #444; background: #fafafa; display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .form-input { border: 1px solid #ddd; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
+  .form-input-label { font-size: 10px; color: #888; margin-bottom: 3px; }
+  .form-input-placeholder { font-size: 12px; color: #ccc; }
+  .form-note { font-size: 10px; color: #aaa; text-align: center; margin-top: 8px; }
+
+  .footer-sec { padding: 20px 16px 24px; background: #f5f3ef; text-align: center; }
+  .footer-logo { font-size: 15px; font-weight: 700; color: #222; letter-spacing: 0.05em; margin-bottom: 4px; }
+  .footer-tagline { font-size: 10px; color: #999; margin-bottom: 14px; }
+  .sns-row { display: flex; justify-content: center; gap: 14px; margin-bottom: 14px; }
+  .sns-icon { width: 34px; height: 34px; border-radius: 50%; background: #fff; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; }
+  .sns-icon .ti { font-size: 17px; color: #555; }
+  .footer-copy { font-size: 9px; color: #bbb; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+
+<h1 class="page-title">金津技研 採用LP ワイヤーフレーム（スマホ版）</h1>
+
+<div class="phone">
+  <div class="phone-inner">
+
+    <!-- ① FV -->
+    <div class="sec">
+      <div class="sec-label">① ファーストビュー</div>
+      <div class="img-block" style="height:130px; margin-bottom:13px;">
+        <i class="ti ti-users" style="font-size:30px;"></i>
+        <span>スタッフ写真（30代・笑顔）</span>
+      </div>
+      <div class="badge-row">
+        <span class="badge">履歴書不要</span>
+        <span class="badge">私服OK</span>
+        <span class="badge">未経験歓迎</span>
+      </div>
+      <div class="headline">未経験でも、<br>"ちゃんと続けられる"<br>工場のお仕事です。</div>
+      <div class="sub">電子部品・照明器具の軽作業中心<br>空調完備 ／ 力仕事ほぼなし ／ 準社員募集</div>
+    </div>
+
+    <!-- ② 日程 -->
+    <div class="sec" style="background:#f9f8f6;">
+      <div class="sec-label">② 説明会日程（カスタム投稿）</div>
+      <div style="font-size:13px; font-weight:700; color:#222; margin-bottom:10px;">開催日程</div>
+      <div class="date-block">
+        <div class="date-row">
+          <div>
+            <div class="date-main">5月30日（金）18:00〜</div>
+            <div class="date-sub"><i class="ti ti-map-pin" style="font-size:10px;"></i> 道の駅さかい ／ 約60分</div>
+          </div>
+          <a class="btn-sm">予約</a>
+        </div>
+        <div class="date-row">
+          <div>
+            <div class="date-main">6月6日（金）18:00〜</div>
+            <div class="date-sub"><i class="ti ti-map-pin" style="font-size:10px;"></i> 道の駅さかい ／ 約60分</div>
+          </div>
+          <a class="btn-sm">予約</a>
+        </div>
+      </div>
+      <div class="fly-note">予約優先ですが、飛び込み参加もOKです</div>
+    </div>
+
+    <!-- ③ 不安訴求 -->
+    <div class="sec">
+      <div class="sec-label">③ こんな不安ありませんか？</div>
+      <div class="anxiety-list">
+        <div class="anx-item">
+          <div class="anx-icon"><i class="ti ti-alert-circle" style="font-size:13px; color:#c48a10;"></i></div>
+          <div class="anx-text">工場勤務は初めて。自分にできるか不安…</div>
+        </div>
+        <div class="anx-item">
+          <div class="anx-icon"><i class="ti ti-users" style="font-size:13px; color:#c48a10;"></i></div>
+          <div class="anx-text">職場の人間関係がうまくいくか心配…</div>
+        </div>
+        <div class="anx-item">
+          <div class="anx-icon"><i class="ti ti-calendar" style="font-size:13px; color:#c48a10;"></i></div>
+          <div class="anx-text">30代での転職、年齢的に大丈夫？</div>
+        </div>
+        <div class="anx-item">
+          <div class="anx-icon"><i class="ti ti-send" style="font-size:13px; color:#c48a10;"></i></div>
+          <div class="anx-text">いきなり応募するのはハードルが高い…</div>
+        </div>
+      </div>
+      <div class="resolve-box">
+        <div class="resolve-text">だから金津技研では、<br>まず会社説明会を開催しています。<br>話を聞くだけでも大歓迎です。</div>
+      </div>
+    </div>
+
+    <!-- ④ 仕事内容 -->
+    <div class="sec">
+      <div class="sec-label">④ 実際の仕事内容（1日の流れ）</div>
+      <div style="font-size:13px; font-weight:700; color:#222; margin-bottom:10px;">こんな1日です</div>
+      <div class="step-list">
+        <div class="step-row">
+          <div class="step-num">1</div>
+          <div><div class="step-main">出勤・着替え</div><div class="step-note">制服あり。ロッカー完備</div></div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">2</div>
+          <div><div class="step-main">部品のセット・ボタン操作</div><div class="step-note">マニュアルあり。最初は先輩がサポート</div></div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">3</div>
+          <div><div class="step-main">仕上がりチェック</div><div class="step-note">目視確認中心。コツはすぐつかめます</div></div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">4</div>
+          <div><div class="step-main">休憩・昼食</div><div class="step-note">休憩室あり。会話しやすい雰囲気です</div></div>
+        </div>
+      </div>
+      <div class="icon-grid">
+        <div class="icon-item"><i class="ti ti-wind"></i><span class="icon-label">冷暖房完備</span></div>
+        <div class="icon-item"><i class="ti ti-barbell"></i><span class="icon-label">力仕事ほぼなし</span></div>
+        <div class="icon-item"><i class="ti ti-book"></i><span class="icon-label">マニュアルあり</span></div>
+        <div class="icon-item"><i class="ti ti-shirt"></i><span class="icon-label">汚れる作業少なめ</span></div>
+      </div>
+    </div>
+
+    <!-- ⑤ 写真・動画 -->
+    <div class="sec">
+      <div class="sec-label">⑤ 写真・採用動画エリア</div>
+      <div class="photo-grid">
+        <div class="photo-box"><i class="ti ti-user-smile"></i>スタッフ写真</div>
+        <div class="photo-box"><i class="ti ti-tool"></i>作業風景</div>
+        <div class="photo-box"><i class="ti ti-building-factory-2"></i>工場内部</div>
+        <div class="photo-box"><i class="ti ti-coffee"></i>休憩風景</div>
+      </div>
+      <div class="video-box">
+        <div class="play-btn"><i class="ti ti-player-play" style="font-size:14px; color:#888;"></i></div>
+        <span style="font-size:12px; color:#888;">採用動画（約2分）</span>
+      </div>
+    </div>
+
+    <!-- ⑥ 選ばれる理由 -->
+    <div class="sec">
+      <div class="sec-label">⑥ 金津技研が選ばれる3つの理由</div>
+      <div class="reason-list">
+        <div class="reason-card">
+          <div class="reason-num">REASON 01</div>
+          <div class="reason-title">未経験スタートのスタッフが多数</div>
+          <div class="reason-desc">前職は接客・介護・販売など様々。入社後に一からスキルを身につけた方がほとんどです。</div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">REASON 02</div>
+          <div class="reason-title">人間関係が穏やか</div>
+          <div class="reason-desc">30代スタッフが多く、落ち着いた雰囲気。「思ったより話しやすかった」という声が多いです。</div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">REASON 03</div>
+          <div class="reason-title">長く安定して働ける環境</div>
+          <div class="reason-desc">正社員登用制度あり。賞与・各種社会保険完備で、長期的なキャリアを描けます。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ⑦ インタビュー -->
+    <div class="sec" style="background:#f9f8f6;">
+      <div class="sec-label">⑦ スタッフインタビュー</div>
+      <div class="interview-card">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+          <div class="avatar">山田<br>さん</div>
+          <div>
+            <div class="iname">山田 さん（35歳）</div>
+            <div class="iattr">前職：販売職 ／ 入社2年目</div>
+          </div>
+        </div>
+        <div class="quote-box">
+          <div class="quote-label">BEFORE — 入社前</div>
+          <div class="quote-text">「工場は体力的にきつそうで、自分には無理かなと思っていました。」</div>
+        </div>
+        <div class="quote-box after">
+          <div class="quote-label">AFTER — 入社後</div>
+          <div class="quote-text">「思ったより体への負担が少なく、先輩も話しかけやすい。2年経った今も毎日楽しく働いています。」</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ⑧ 説明会の流れ -->
+    <div class="sec">
+      <div class="sec-label">⑧ 説明会の流れ</div>
+      <div class="flow-list">
+        <div class="flow-step">
+          <div class="flow-num">1</div>
+          <div class="flow-text">受付（履歴書不要・私服でOK）</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">2</div>
+          <div class="flow-text">仕事内容・職場環境のご説明（約30分）</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">3</div>
+          <div class="flow-text">自由に質問できる時間（約20分）</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">4</div>
+          <div class="flow-text">希望者のみ個別面談（任意）</div>
+        </div>
+      </div>
+      <div class="caution-box">
+        <div class="caution-text"><i class="ti ti-check" style="font-size:12px; margin-right:4px;"></i>その場での応募・採用は一切ありません。<br>まず雰囲気をつかみに来てください。</div>
+      </div>
+    </div>
+
+    <!-- ⑨ 募集要項 -->
+    <div class="sec">
+      <div class="sec-label">⑨ 募集要項</div>
+      <table class="req-table">
+        <tr><td class="req-label">雇用形態</td><td class="req-val">準社員</td></tr>
+        <tr><td class="req-label">勤務地</td><td class="req-val">福井県あわら市</td></tr>
+        <tr><td class="req-label">勤務時間</td><td class="req-val">8:00〜17:00（実働8h）</td></tr>
+        <tr><td class="req-label">給与</td><td class="req-val">時給 ●●●円〜</td></tr>
+        <tr><td class="req-label">休日</td><td class="req-val">土日祝・年間●●日</td></tr>
+        <tr><td class="req-label">福利厚生</td><td class="req-val">社会保険・賞与・正社員登用</td></tr>
+      </table>
+      <a class="btn-link">詳細の採用情報を見る <i class="ti ti-arrow-right" style="font-size:13px;"></i></a>
+    </div>
+
+    <!-- ⑩ FAQ -->
+    <div class="sec">
+      <div class="sec-label">⑩ よくある質問</div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-badge">Q</span>未経験でも応募できますか？</div>
+          <div class="faq-a">はい。入社スタッフの大半が未経験からスタートしています。丁寧にお教えします。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-badge">Q</span>30代・40代でも大丈夫ですか？</div>
+          <div class="faq-a">もちろんです。30代を中心に幅広い年齢のスタッフが活躍しています。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-badge">Q</span>女性も働いていますか？</div>
+          <div class="faq-a">はい。女性スタッフが多く在籍。力仕事は少なく働きやすい環境です。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-badge">Q</span>正社員になれますか？</div>
+          <div class="faq-a">正社員登用制度があります。実績のある方は積極的に登用しています。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-badge">Q</span>髪色や服装に決まりはありますか？</div>
+          <div class="faq-a">説明会は私服・髪色自由でお越しください。勤務中は制服着用です。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-badge">Q</span>残業はどのくらいありますか？</div>
+          <div class="faq-a">月平均●時間程度です。繁忙期以外はほとんどありません。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ⑪ 最終CTA -->
+    <div class="sec">
+      <div class="sec-label">⑪ 最終CTA（説明会予約フォーム）</div>
+      <div class="cta-lead">
+        <strong>まずは話を聞くだけでもOKです。</strong>
+        <span>お気軽に会社説明会へご参加ください。</span>
+      </div>
+      <div class="form-card">
+        <div class="form-label">希望日程を選択（カスタム投稿）</div>
+        <div class="form-select">
+          <span style="font-size:12px; color:#bbb;">参加希望日を選んでください</span>
+          <i class="ti ti-chevron-down" style="font-size:14px; color:#aaa;"></i>
+        </div>
+        <div class="form-input">
+          <div class="form-input-label">お名前</div>
+          <div class="form-input-placeholder">例）金津 太郎</div>
+        </div>
+        <div class="form-input">
+          <div class="form-input-label">電話番号</div>
+          <div class="form-input-placeholder">例）090-0000-0000</div>
+        </div>
+        <a class="btn-primary" style="margin-top:6px;">説明会を予約する</a>
+        <div class="form-note">予約なしの飛び込み参加も歓迎しています</div>
+      </div>
+    </div>
+
+    <!-- フッター -->
+    <div class="footer-sec">
+      <div class="footer-logo">株式会社 金津技研</div>
+      <div class="footer-tagline">Kanazugiken Co., Ltd.</div>
+      <div class="sns-row">
+        <div class="sns-icon"><i class="ti ti-brand-instagram"></i></div>
+        <div class="sns-icon"><i class="ti ti-brand-x"></i></div>
+        <div class="sns-icon"><i class="ti ti-brand-facebook"></i></div>
+        <div class="sns-icon"><i class="ti ti-brand-line"></i></div>
+      </div>
+      <div class="footer-copy">© 2025 Kanazugiken Co., Ltd. All Rights Reserved.</div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
