@@ -9,94 +9,96 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #f0ede8; font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif; padding: 40px 20px 60px; min-height: 100vh; }
   h1.page-title { text-align: center; font-size: 13px; font-weight: 500; color: #888; letter-spacing: 0.08em; margin-bottom: 28px; }
-
   .phone { width: 340px; margin: 0 auto; background: #e2dfd9; border-radius: 40px; padding: 14px; box-shadow: 0 2px 0 #c8c4be, 0 4px 0 #b8b4ae; }
   .phone-inner { background: #fff; border-radius: 28px; overflow: hidden; }
-
   .sec { border-bottom: 1px solid #eee; padding: 18px 16px; }
   .sec:last-child { border-bottom: none; }
   .sec-label { font-size: 9px; font-weight: 700; color: #aaa; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 10px; display: flex; align-items: center; gap: 6px; }
   .sec-label::after { content: ''; flex: 1; height: 0.5px; background: #eee; }
-
+  .sec-label .new { font-size: 8px; background: #FEF3C7; color: #92400E; padding: 1px 5px; border-radius: 3px; font-weight: 700; }
   .img-block { background: #f5f3ef; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #bbb; font-size: 11px; border: 1px dashed #ddd; gap: 8px; }
   .headline { font-size: 18px; font-weight: 700; color: #222; line-height: 1.55; margin-bottom: 8px; }
   .sub { font-size: 11px; color: #777; line-height: 1.7; margin-bottom: 12px; }
   .badge-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
   .badge { font-size: 10px; padding: 3px 9px; border-radius: 20px; border: 1px solid #ddd; color: #666; background: #fafafa; }
-
-  .btn-primary { display: block; width: 100%; padding: 13px; text-align: center; font-size: 13px; font-weight: 700; border-radius: 10px; background: #1a8a64; color: #fff; border: none; margin-bottom: 8px; text-decoration: none; }
+  .btn-primary { display: block; width: 100%; padding: 13px; text-align: center; font-size: 13px; font-weight: 700; border-radius: 10px; background: #33a4a1; color: #fff; border: none; margin-bottom: 8px; text-decoration: none; }
   .btn-secondary { display: block; width: 100%; padding: 12px; text-align: center; font-size: 13px; border-radius: 10px; border: 1px solid #ddd; color: #444; background: #fff; text-decoration: none; }
-
   .date-block { background: #f5f3ef; border-radius: 10px; padding: 0 14px; }
   .date-row { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #e8e5e0; }
   .date-row:last-child { border-bottom: none; }
   .date-main { font-size: 13px; font-weight: 700; color: #222; }
   .date-sub { font-size: 10px; color: #888; margin-top: 2px; }
-  .btn-sm { padding: 7px 14px; font-size: 11px; font-weight: 700; border-radius: 8px; background: #1a8a64; color: #fff; border: none; white-space: nowrap; text-decoration: none; display: inline-block; }
+  .btn-sm { padding: 7px 14px; font-size: 11px; font-weight: 700; border-radius: 8px; background: #33a4a1; color: #fff; border: none; white-space: nowrap; text-decoration: none; display: inline-block; }
   .fly-note { font-size: 10px; color: #999; text-align: center; margin-top: 10px; }
-
   .anxiety-list { border: 1px solid #eee; border-radius: 10px; overflow: hidden; }
   .anx-item { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border-bottom: 1px solid #eee; background: #fff; }
   .anx-item:last-child { border-bottom: none; }
   .anx-icon { width: 26px; height: 26px; border-radius: 50%; background: #fff8ec; border: 1px solid #f5d08a; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
   .anx-text { font-size: 12px; color: #333; line-height: 1.55; }
-  .resolve-box { background: #e8f8f1; border-radius: 10px; padding: 12px 14px; margin-top: 12px; }
-  .resolve-text { font-size: 12px; color: #0d6b4a; line-height: 1.7; font-weight: 600; }
-
+  .resolve-box { background: #e6f4f4; border-radius: 10px; padding: 12px 14px; margin-top: 12px; }
+  .resolve-text { font-size: 12px; color: #1a6a68; line-height: 1.7; font-weight: 600; }
+  /* 金津技研とは */
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 8px; }
+  .about-item { background: #f5f3ef; border-radius: 8px; padding: 10px 8px; text-align: center; }
+  .about-icon { font-size: 20px; color: #33a4a1; margin-bottom: 4px; }
+  .about-label { font-size: 10px; font-weight: 700; color: #222; margin-bottom: 2px; }
+  .about-val { font-size: 9px; color: #666; line-height: 1.5; }
+  .about-lead { font-size: 12px; color: #555; line-height: 1.65; margin-bottom: 10px; }
+  /* 仕事内容 */
   .step-list { display: flex; flex-direction: column; gap: 0; }
   .step-row { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px dashed #eee; }
   .step-row:last-child { border-bottom: none; }
-  .step-num { width: 24px; height: 24px; border-radius: 50%; background: #e8f8f1; color: #0d6b4a; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .step-num { width: 24px; height: 24px; border-radius: 50%; background: #e6f4f4; color: #1a6a68; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
   .step-main { font-size: 12px; font-weight: 600; color: #222; }
   .step-note { font-size: 10px; color: #888; margin-top: 2px; }
   .icon-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
   .icon-item { background: #f5f3ef; border-radius: 8px; padding: 9px 10px; display: flex; align-items: center; gap: 8px; }
-  .icon-item .ti { font-size: 17px; color: #1a8a64; }
+  .icon-item .ti { font-size: 17px; color: #33a4a1; }
   .icon-label { font-size: 11px; color: #333; }
-
+  /* 写真・動画 */
   .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 8px; }
   .photo-box { height: 72px; border-radius: 8px; background: #f5f3ef; border: 1px dashed #ddd; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10px; color: #aaa; }
   .photo-box .ti { font-size: 20px; }
   .video-box { background: #f5f3ef; border-radius: 8px; height: 84px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px dashed #ddd; }
   .play-btn { width: 32px; height: 32px; border-radius: 50%; background: #fff; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; }
-
+  /* 選ばれる理由 */
   .reason-list { display: flex; flex-direction: column; gap: 8px; }
   .reason-card { background: #f5f3ef; border-radius: 10px; padding: 12px 14px; }
-  .reason-num { font-size: 9px; color: #1a8a64; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 4px; }
+  .reason-num { font-size: 9px; color: #33a4a1; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 4px; }
   .reason-title { font-size: 13px; font-weight: 700; color: #222; margin-bottom: 4px; }
   .reason-desc { font-size: 11px; color: #666; line-height: 1.6; }
-
+  /* インタビュー */
   .interview-card { background: #f5f3ef; border-radius: 10px; padding: 14px; }
-  .avatar { width: 42px; height: 42px; border-radius: 50%; background: #e8f8f1; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #0d6b4a; font-weight: 700; flex-shrink: 0; text-align: center; line-height: 1.4; }
+  .avatar { width: 42px; height: 42px; border-radius: 50%; background: #e6f4f4; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #1a6a68; font-weight: 700; flex-shrink: 0; text-align: center; line-height: 1.4; }
   .iname { font-size: 13px; font-weight: 700; color: #222; }
   .iattr { font-size: 10px; color: #888; margin-top: 2px; }
   .quote-box { margin-top: 10px; padding: 9px 11px; background: #fff; border-left: 3px solid #c8e8dc; }
-  .quote-box.after { border-left-color: #1a8a64; margin-top: 6px; }
-  .quote-label { font-size: 9px; color: #1a8a64; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 3px; }
+  .quote-box.after { border-left-color: #33a4a1; margin-top: 6px; }
+  .quote-label { font-size: 9px; color: #33a4a1; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 3px; }
   .quote-text { font-size: 11px; color: #555; line-height: 1.65; }
-
+  /* 説明会の流れ */
   .flow-list { display: flex; flex-direction: column; }
   .flow-step { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px dashed #eee; }
   .flow-step:last-child { border-bottom: none; }
-  .flow-num { width: 26px; height: 26px; border-radius: 50%; background: #e8f8f1; color: #0d6b4a; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .flow-num { width: 26px; height: 26px; border-radius: 50%; background: #e6f4f4; color: #1a6a68; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .flow-text { font-size: 12px; color: #333; line-height: 1.55; padding-top: 4px; }
   .caution-box { background: #fff8ec; border-radius: 8px; padding: 10px 12px; margin-top: 12px; border: 1px solid #f5d08a; }
   .caution-text { font-size: 11px; color: #7a5a0d; line-height: 1.65; }
-
+  /* 募集要項 */
   .req-table { width: 100%; font-size: 12px; }
   .req-table tr td { padding: 9px 0; border-bottom: 1px solid #f0ede8; vertical-align: top; }
   .req-table tr:last-child td { border-bottom: none; }
   .req-label { color: #888; width: 38%; }
   .req-val { color: #222; font-weight: 600; text-align: right; }
   .btn-link { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; padding: 11px; border-radius: 10px; border: 1px solid #ddd; color: #444; background: #fafafa; font-size: 12px; margin-top: 12px; text-decoration: none; }
-
+  /* FAQ */
   .faq-list { display: flex; flex-direction: column; }
   .faq-item { padding: 10px 0; border-bottom: 1px solid #f0ede8; }
   .faq-item:last-child { border-bottom: none; }
   .faq-q { font-size: 12px; font-weight: 600; color: #222; margin-bottom: 4px; display: flex; gap: 6px; }
-  .q-badge { color: #1a8a64; font-weight: 700; flex-shrink: 0; }
+  .q-badge { color: #33a4a1; font-weight: 700; flex-shrink: 0; }
   .faq-a { font-size: 11px; color: #666; line-height: 1.65; padding-left: 18px; }
-
+  /* CTA */
   .cta-lead { text-align: center; margin-bottom: 16px; }
   .cta-lead strong { display: block; font-size: 15px; font-weight: 700; color: #222; margin-bottom: 4px; }
   .cta-lead span { font-size: 11px; color: #888; }
@@ -107,7 +109,7 @@
   .form-input-label { font-size: 10px; color: #888; margin-bottom: 3px; }
   .form-input-placeholder { font-size: 12px; color: #ccc; }
   .form-note { font-size: 10px; color: #aaa; text-align: center; margin-top: 8px; }
-
+  /* フッター */
   .footer-sec { padding: 20px 16px 24px; background: #f5f3ef; text-align: center; }
   .footer-logo { font-size: 15px; font-weight: 700; color: #222; letter-spacing: 0.05em; margin-bottom: 4px; }
   .footer-tagline { font-size: 10px; color: #999; margin-bottom: 14px; }
@@ -118,9 +120,7 @@
 </style>
 </head>
 <body>
-
 <h1 class="page-title">金津技研 採用LP ワイヤーフレーム（スマホ版）</h1>
-
 <div class="phone">
   <div class="phone-inner">
 
@@ -189,9 +189,32 @@
       </div>
     </div>
 
-    <!-- ④ 仕事内容 -->
+    <!-- ④ 金津技研とは（NEW） -->
+    <div class="sec" style="background:#f9f8f6;">
+      <div class="sec-label">④ 金津技研とは</div>
+      <div class="about-lead">地域に根ざした製造業として、電子部品・照明器具の生産を支えています。未経験の方が安心して長く働ける環境を大切にしています。</div>
+      <div class="about-grid">
+        <div class="about-item">
+          <div class="about-icon"><i class="ti ti-building-factory-2"></i></div>
+          <div class="about-label">創業●●年</div>
+          <div class="about-val">地域に根ざした<br>安定企業</div>
+        </div>
+        <div class="about-item">
+          <div class="about-icon"><i class="ti ti-users"></i></div>
+          <div class="about-label">社員数●●名</div>
+          <div class="about-val">30代スタッフが<br>中心</div>
+        </div>
+        <div class="about-item">
+          <div class="about-icon"><i class="ti ti-award"></i></div>
+          <div class="about-label">正社員登用あり</div>
+          <div class="about-val">長く続けられる<br>環境</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ⑤ 仕事内容 -->
     <div class="sec">
-      <div class="sec-label">④ 実際の仕事内容（1日の流れ）</div>
+      <div class="sec-label">⑤ 実際の仕事内容（1日の流れ）</div>
       <div style="font-size:13px; font-weight:700; color:#222; margin-bottom:10px;">こんな1日です</div>
       <div class="step-list">
         <div class="step-row">
@@ -219,9 +242,9 @@
       </div>
     </div>
 
-    <!-- ⑤ 写真・動画 -->
+    <!-- ⑥ 写真・動画 -->
     <div class="sec">
-      <div class="sec-label">⑤ 写真・採用動画エリア</div>
+      <div class="sec-label">⑥ 写真・採用動画エリア</div>
       <div class="photo-grid">
         <div class="photo-box"><i class="ti ti-user-smile"></i>スタッフ写真</div>
         <div class="photo-box"><i class="ti ti-tool"></i>作業風景</div>
@@ -234,9 +257,9 @@
       </div>
     </div>
 
-    <!-- ⑥ 選ばれる理由 -->
+    <!-- ⑦ 選ばれる理由 -->
     <div class="sec">
-      <div class="sec-label">⑥ 金津技研が選ばれる3つの理由</div>
+      <div class="sec-label">⑦ 金津技研が選ばれる3つの理由</div>
       <div class="reason-list">
         <div class="reason-card">
           <div class="reason-num">REASON 01</div>
@@ -256,9 +279,9 @@
       </div>
     </div>
 
-    <!-- ⑦ インタビュー -->
+    <!-- ⑧ インタビュー -->
     <div class="sec" style="background:#f9f8f6;">
-      <div class="sec-label">⑦ スタッフインタビュー</div>
+      <div class="sec-label">⑧ スタッフインタビュー</div>
       <div class="interview-card">
         <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
           <div class="avatar">山田<br>さん</div>
@@ -278,9 +301,9 @@
       </div>
     </div>
 
-    <!-- ⑧ 説明会の流れ -->
+    <!-- ⑨ 説明会の流れ -->
     <div class="sec">
-      <div class="sec-label">⑧ 説明会の流れ</div>
+      <div class="sec-label">⑨ 説明会の流れ</div>
       <div class="flow-list">
         <div class="flow-step">
           <div class="flow-num">1</div>
@@ -304,9 +327,9 @@
       </div>
     </div>
 
-    <!-- ⑨ 募集要項 -->
+    <!-- ⑩ 募集要項 -->
     <div class="sec">
-      <div class="sec-label">⑨ 募集要項</div>
+      <div class="sec-label">⑩ 募集要項</div>
       <table class="req-table">
         <tr><td class="req-label">雇用形態</td><td class="req-val">準社員</td></tr>
         <tr><td class="req-label">勤務地</td><td class="req-val">福井県あわら市</td></tr>
@@ -318,9 +341,9 @@
       <a class="btn-link">詳細の採用情報を見る <i class="ti ti-arrow-right" style="font-size:13px;"></i></a>
     </div>
 
-    <!-- ⑩ FAQ -->
+    <!-- ⑪ FAQ -->
     <div class="sec">
-      <div class="sec-label">⑩ よくある質問</div>
+      <div class="sec-label">⑪ よくある質問</div>
       <div class="faq-list">
         <div class="faq-item">
           <div class="faq-q"><span class="q-badge">Q</span>未経験でも応募できますか？</div>
@@ -349,9 +372,9 @@
       </div>
     </div>
 
-    <!-- ⑪ 最終CTA -->
+    <!-- ⑫ 最終CTA -->
     <div class="sec">
-      <div class="sec-label">⑪ 最終CTA（説明会予約フォーム）</div>
+      <div class="sec-label">⑫ 最終CTA（説明会予約フォーム）</div>
       <div class="cta-lead">
         <strong>まずは話を聞くだけでもOKです。</strong>
         <span>お気軽に会社説明会へご参加ください。</span>
@@ -390,6 +413,5 @@
 
   </div>
 </div>
-
 </body>
 </html>
